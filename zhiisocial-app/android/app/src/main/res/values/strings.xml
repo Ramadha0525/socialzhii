@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">ZhiiSocial</string>
+    <string name="title_activity_main">ZhiiSocial</string>
+    <string name="package_name">com.zhiisocial.app</string>
+    <string name="custom_url_scheme">com.zhiisocial.app</string>
+</resources>

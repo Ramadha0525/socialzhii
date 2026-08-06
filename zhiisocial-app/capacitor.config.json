@@ -1,0 +1,18 @@
+{
+  "appId": "com.zhiisocial.app",
+  "appName": "ZhiiSocial",
+  "webDir": "www",
+  "server": {
+    "url": "https://social.zhiisham-official.web.id",
+    "cleartext": true,
+    "allowNavigation": [
+      "social.zhiisham-official.web.id",
+      "*.zhiisham-official.web.id"
+    ]
+  },
+  "android": {
+    "allowMixedContent": true,
+    "captureInput": true,
+    "webContentsDebuggingEnabled": false
+  }
+}
